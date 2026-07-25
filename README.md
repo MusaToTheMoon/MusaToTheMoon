@@ -53,7 +53,7 @@ Python (PyTorch, scikit-learn, numpy, pandas, W&B), C, C++, JavaScript (ReactJS,
 
 | Project | What it is |
 | --- | --- |
-| [Cross-lingual Medical Adaptation](https://github.com/MusaToTheMoon/Adaptation) | Adapts general-purpose LLMs to Arabic medical tasks with targeted LoRA, placing adapters via activation patching and KL-based layer selection: submitted to EMNLP 2026. |
+| Cross-lingual Medical Adaptation | Adapts general-purpose LLMs to Arabic medical tasks with targeted LoRA, placing adapters via activation patching and KL-based layer selection: submitted to EMNLP 2026. |
 | JEPA World Model | Joint embedding predictive architecture trained with VICReg on agent trajectories |
 | MiniOO Interpreter | Interpreter for an Object-Oriented language in OCaml: static scoping checks and small-step operational semantics |
 
